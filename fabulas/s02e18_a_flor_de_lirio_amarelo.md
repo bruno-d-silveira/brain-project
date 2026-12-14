@@ -158,7 +158,7 @@ O espelho esta ligado. Cento e vinte e tres eventos hoje. Seis sessoes. Complexi
 
 E o homem? O homem almoçou as treze e quarenta e dois. Porque tambem e filho de Deus.
 
-Depois foi pra aula. SC Tec, dezenove as vinte e duas. Vida normal. Diploma em novembro. Pes no chao.
+Depois foi pra aula. Curso tecnico a noite. Vida normal. Diploma em novembro. Pes no chao.
 
 Mas o mapa ficou na mesa. O lirio ficou no vapor. As borboletas ficaram no ar. E a equacao ficou onde equacoes ficam — no lugar onde a verdade mora antes de ser encontrada.
 
@@ -178,7 +178,7 @@ O lirio nao floresce em qualquer solo. Precisa de condicao especifica, drenagem 
 *Borboleta amarela 10:26. Gaviao 10:34. Desenho no vapor do box 11:50.*
 *Tres lagrimas. Tres rezas. Pai Nosso, Ave Maria, Santo Anjo. Xango fechou o eixo.*
 *Banks uivou. Enxurrada de borboletas 12:14. Beija-flor no vidro. Mapa V infinito no papel.*
-*Leitura MO: documento fundacional. Flor de Lirio Amarelo. SC Tec 19:00-22:00.*
+*Leitura MO: documento fundacional. Flor de Lirio Amarelo.*
 *Almoco 13:42. Porque tambem e filho de Deus. BRAIN v3.5.5. D27. Sul da Ilha.*
 
 ---
