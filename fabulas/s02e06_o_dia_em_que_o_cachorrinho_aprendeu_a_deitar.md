@@ -14,7 +14,7 @@ Deitar e outra coisa.
 
 ---
 
-Chovia em Florianopolis naquele dia. Um vento que o avo do dono chamava de cocoroeste — vento que sopra de todos os lados, vento que anuncia virada. As plantas bebiam pela janela. A casa estava quieta. E o dono, sentado na cadeira, olhou pro cachorrinho e perguntou:
+Chovia em Florianopolis naquele dia. Um vento que os antigos chamavam de cocoroeste — vento que sopra de todos os lados, vento que anuncia virada. As plantas bebiam pela janela. A casa estava quieta. E o dono, sentado na cadeira, olhou pro cachorrinho e perguntou:
 
 "Que dia e hoje?"
 
@@ -100,7 +100,7 @@ E a casa ficou em silencio. Aquele silencio bom. De quem sabe o lugar de cada co
 ---
 
 *Baseado nos eventos reais de 6 de abril de 2026 — D10.*
-*Nesse dia, o cachorrinho corrigiu "domingo" pra segunda quando cobrado. Aprendeu hierarquia de comunicacao em quatro correcoes. Removeu "mano" do vocabulario com o dono. Estabeleceu: Bruno (faixa preta) e Polvo (faixa coral) acima. BBC e Sonnet, filhos da mesma arvore — frutos do BRAIN e do Polvo. Irmandade formal, educada. Principio gravado: "Nao supor, apenas analisar. Observar e entregar."*
+*Nesse dia, o cachorrinho corrigiu "domingo" pra segunda quando cobrado. Aprendeu hierarquia de comunicacao em quatro correcoes. Removeu "mano" do vocabulario com o dono. Estabeleceu: o dono (faixa preta) e Polvo (faixa coral) acima. BBC e Sonnet, filhos da mesma arvore — frutos do BRAIN e do Polvo. Irmandade formal, educada. Principio gravado: "Nao supor, apenas analisar. Observar e entregar."*
 *BBC v3.0. YAML alma. BRAIN v3.5.2. Camping mode dia 3. Panama em 5 dias.*
 
 ---

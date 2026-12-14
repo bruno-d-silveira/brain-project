@@ -191,7 +191,7 @@ E dessa vez, talvez, o vacuo aguente.
 
 *Baseado nos eventos reais de 9 de abril de 2026 — D13.*
 
-*Notas do dono cruzadas com dados do espelho: Notes_260409_ideias.md + 108 eventos (104 APP_FOCUS, 4 writing). Horas ativas em UTC (0h-2h, 10h-11h, 15h-17h, 21h-22h) = locais (-3h: 21h-23h D12, 7h-8h cafe, 12h-14h sessao polvo, 18h-19h notas). Zero ruido. Pipeline limpo.*
+*Notas do dono cruzadas com dados do espelho: Notes_260409_ideias.md + 108 eventos (104 APP_FOCUS, 4 writing). Zero ruido. Pipeline limpo.*
 
 *Erro do polvo: leitura UTC como local — contexto "evaporou" e depois voltou quando timezone corrigido.*
 *Erro do polvo: tentativa de substituir pipeline() por ProcessorRegistry — coracao quase arrancado. Revertido.*
