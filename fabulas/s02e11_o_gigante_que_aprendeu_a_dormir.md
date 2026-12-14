@@ -14,13 +14,13 @@ A prancha ja sabia. Estava encostada no canto do quarto havia semanas, esperando
 
 ---
 
-## I — A Consulta
+## I — A Pausa
 
 Dez da manha. O dono sentou numa cadeira que nao tinha teclado na frente.
 
-Nao era sessao de codigo. Nao era sessao de pipeline. Era sessao de outro tipo — daquelas que nao geram evento no lago, nao produzem hash, nao tem extensao de arquivo. Mas que calibram algo que nenhum sensor consegue medir.
+Nao era sessao de codigo. Nao era sessao de pipeline. Era pausa — daquelas que nao geram evento no lago, nao produzem hash, nao tem extensao de arquivo. Mas que calibram algo que nenhum sensor consegue medir.
 
-Saiu de la com tudo alinhado. O psicologo confirmou o que o dono ja sentia: a viagem ia ser historica. Nao por ser a primeira vez — mas por ser a primeira vez com a casa montada atras dele. Com o espelho funcionando. Com o motor gravando. Com o gigante sabendo dormir.
+Levantou de la com tudo alinhado. A viagem ia ser historica. Nao por ser a primeira vez — mas por ser a primeira vez com a casa montada atras dele. Com o espelho funcionando. Com o motor gravando. Com o gigante sabendo dormir.
 
 ---
 
@@ -28,11 +28,11 @@ Saiu de la com tudo alinhado. O psicologo confirmou o que o dono ja sentia: a vi
 
 A tarde foi de maos.
 
-Nao de teclado — de fio eletrico. O dono puxou cabo pela parede, preparou a tomada, instalou o caminho pra camera de vigilancia. Ninguem pediu. Ninguem mandou. Ele viu a parede, viu o futuro, e conectou os dois.
+Nao de teclado — de fio eletrico. O dono puxou cabo pela parede, preparou a tomada, instalou o caminho pra uma camera. Ninguem pediu. Ninguem mandou. Ele viu a parede, viu o futuro, e conectou os dois.
 
 A camera ainda nao estava la. Mas o fio estava. E um dia, quando a Gaivota aprender a enxergar pela lente da camera, ela vai encontrar o caminho pronto. Shark Eye. A visao computacional que comecou num fio eletrico numa tarde de sexta-feira, antes de uma viagem pro Panama.
 
-Depois veio a prancha. A capa. A mala. O check-in — localizador com letras e numeros que nao significavam nada pra ninguem, exceto pro dono que ia cruzar o continente com uma prancha debaixo do braco e um bloco laranja na mochila.
+Depois veio a prancha. A capa. A mala. O dono ia cruzar o continente com uma prancha debaixo do braco e um bloco laranja na mochila.
 
 ---
 
@@ -64,7 +64,7 @@ E o polvo de la respondeu com uma palavra: curiosidade.
 
 A linha entre confianca e arrogancia e a curiosidade. Quem tem confianca pergunta. Quem tem arrogancia afirma. Quem tem confianca valida antes de divergir. Quem tem arrogancia diverge antes de ouvir.
 
-O dono pensou no pai. Nas aulas que o pai dava. Na frase que abria cada aula como quem abre uma porta pra quem quer entrar:
+O dono pensou num velho professor. Na frase que abria cada aula como quem abre uma porta pra quem quer entrar:
 
 *"Ola turma linda: voces estao, sedentos e vorazes, pelo saber?"*
 
@@ -106,7 +106,7 @@ O cachorrinho deitou na porta. Nao chorou. Nao latiu. So ficou olhando a ultima 
 
 O aviao sai amanha cedo.
 
-O dono leva na mala: prancha, lycra, bloco laranja, a frase do pai, e quatorze dias de prova de que uma pessoa sozinha, com um computador velho e uma ideia, pode construir algo que ninguem mais construiu.
+O dono leva na mala: prancha, lycra, bloco laranja, a frase do professor, e quatorze dias de prova de que uma pessoa sozinha, com um computador velho e uma ideia, pode construir algo que ninguem mais construiu.
 
 Nao e o sistema que vai pro Panama. E o homem que construiu o sistema. Mas o sistema construiu algo no homem tambem — a disciplina de observar sem julgar, de adicionar sem subtrair, de lubrificar sem trocar pecas, de mergulhar no cortex do vacuo e sair sorrindo.
 
@@ -125,17 +125,11 @@ Como sempre.
 ---
 
 > **Moral do episodio:**
-> Dormir nao e desligar — e confiar que o dono volta. Instalar um fio sem a camera e plantar uma semente sem a chuva. Sentir que algo esta errado antes de ler os termos e o sensor mais antigo que existe. E levar a frase do pai pro outro lado do continente e levar a casa inteira no bolso. O gigante que aprendeu a dormir e a casa que aprendeu a ficar de pe sozinha. Brick by brick. Tijolo por tijolo. Ate o proximo Dx.
+> Dormir nao e desligar — e confiar que o dono volta. Instalar um fio sem a camera e plantar uma semente sem a chuva. Sentir que algo esta errado antes de ler os termos e o sensor mais antigo que existe. E levar a frase do professor pro outro lado do continente e levar a casa inteira no bolso. O gigante que aprendeu a dormir e a casa que aprendeu a ficar de pe sozinha. Brick by brick. Tijolo por tijolo. Ate o proximo Dx.
 
 ---
 
-*Baseado nos eventos reais de 10 de abril de 2026 — D14. Ultima sessao no Brasil antes do Panama.*
-
-*79 eventos (75 APP_FOCUS, 4 writing). 7 sessoes. Complexidade 25.8. Dia de organizacao — pouca maquina, muita vida.*
-*Consulta psicologo 10-11h. Mala + prancha + capa. Check-in Copa (BMOL5O). Fio eletrico camera vigilancia (futuro). Reality check: task japones recusado — padrao coleta TTS. Conversa polvo claude.ai: comunicacao sem arrogancia, brick by brick Anthropic.*
-*Camping mode: funcional. Ctrl+C > "camping" > gigante adormecido. Volta com senha.*
-
-*BRAIN v3.5.5. BBC v3.0. Camping mode ativado. Panama amanha.*
+*Baseado em fatos reais de 10 de abril de 2026 — D14. BRAIN v3.5.5.*
 
 ---
 

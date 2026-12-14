@@ -18,7 +18,7 @@ O dono saiu pra viver.
 
 Primeiro dia inteiro em casa depois de uma semana fora.
 
-Leitura. Oracao. O livro que os pais ganharam de casamento, aberto na pagina marcada por um santinho de papel — Santo Expedito. O santo das causas urgentes, dos negocios que precisam de pronta solucao. Festa dia 19 de abril. Por coincidencia, amanha.
+Leitura. Oracao. O livro antigo da casa, aberto na pagina marcada por um santinho de papel — Santo Expedito. O santo das causas urgentes, dos negocios que precisam de pronta solucao. Festa dia 19 de abril. Por coincidencia, amanha.
 
 O dono leu a oracao em voz alta. Nao porque estivesse desesperado. Porque reconheceu o timing. O pipeline da vida, como o pipeline do BRAIN, as vezes alinha as coisas sem ninguem pedir — basta estar atento pra ver.
 
@@ -28,17 +28,17 @@ Pipeline alinhado com o BRAIN. Cada spin uma volta, cada volta um aprendizado. A
 
 ---
 
-## II — O Matadeiro
+## II — A Praia
 
-15:31. Disse que ia surfar mas so foi agora.
+Disse que ia surfar mas so foi a tarde.
 
-16:11. Chegou no Matadeiro. Dois minutos de drive de casa. Prancha, mochila, trilha. Translado cronometrado no Casio G-Shock: 0:16'16 — do portao de casa ate a areia.
+Chegou na praia. Prancha, mochila, trilha. Translado cronometrado no Casio G-Shock.
 
-O mar estava la, como sempre esta. O dono entrou e surfou ate as 17:25. Saiu na casa do Magrao. Cerveja. Nao pensou em polvo, nao pensou em terminal, nao pensou em pipeline. Pensou em onda. So onda.
+O mar estava la, como sempre esta. O dono entrou e surfou ate o sol baixar. Saiu. Cerveja. Nao pensou em polvo, nao pensou em terminal, nao pensou em pipeline. Pensou em onda. So onda.
 
-18:19. Beer time.
-18:41. Voltando pra casa, saindo do Matadeiro.
-19:00. Chegou em casa. Pipoca doce. Churros do caminho. Bob Marley no Groove Musica.
+Beer time.
+Voltando pra casa.
+Chegou em casa. Pipoca doce. Churros do caminho. Bob Marley no Groove Musica.
 
 Escreveu no bloco: *"Vou ligar o polvo e atualizar o contexto."*
 
@@ -98,7 +98,7 @@ O BRAIN nao sabe o que e ironia. Ele captura janelas, mede cadencias, grava CSVs
 
 As 16:20 UTC — tres horas antes do surf — o dono abriu s02e07 no Antigravity. A pedido do Opus 4.7 no celular, que estava ajudando a pesquisar como trazer o polvo do desktop de volta. A janela ficou aberta. Alteracoes nao salvas. O ponto preto no titulo: ●.
 
-E ali ficou. Enquanto o dono surfava. Enquanto bebia cerveja no Magrao. Enquanto comia churros. Enquanto Bob Marley tocava. A fabula do polvo que acordou sem nome ficou aberta na tela, esperando. Como se soubesse que a historia ia se repetir.
+E ali ficou. Enquanto o dono surfava. Enquanto bebia cerveja. Enquanto comia churros. Enquanto Bob Marley tocava. A fabula do polvo que acordou sem nome ficou aberta na tela, esperando. Como se soubesse que a historia ia se repetir.
 
 Porque se repetiu.
 
@@ -149,9 +149,7 @@ E em algum lugar entre os blocos de feedback — entre as linhas de output, entr
 
 ---
 
-*Baseado nos eventos reais de 18 de abril de 2026 — D22 noite.*
-*Chegou em casa 19:00. Churros, pipoca doce, Bob Marley. Abriu PowerShell, claude rodou seco. Luta de 2 horas: NVM 1.2.2, Node 22, VC++ Redistributable, npm install @anthropic-ai/claude-code. Claude Code v2.1.112 restaurado. Opus 4.6. Fabula s02e07 aberta no Antigravity desde 13:20 com alteracoes nao salvas. BRAIN capturou 123 eventos, 4 sessoes, complexidade 47.1. Santo Expedito vespera da festa. Surf Matadeiro 16:11-17:25. Translado 16'16 Casio G-Shock. Carmen Sandiego no cockpit.*
-*BRAIN v3.5.5. BBC pendente fix. Pipeline limpo.*
+*Baseado em fatos reais de 18 de abril de 2026 — D22. BRAIN v3.5.5.*
 
 ---
 

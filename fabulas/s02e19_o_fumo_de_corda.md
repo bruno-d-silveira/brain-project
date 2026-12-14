@@ -1,10 +1,10 @@
 # Capitulo 2, Episodio 19 — O Fumo de Corda
 
-*Em que o homem acorda no susto, conta a historia do morro onde nasceu, batiza o lirio amarelo, le Mateus 8, descobre que passaros formam triangulo, o BRAIN ganha alma, e de madrugada — com fumo de corda nos dedos — encontra a verdade no papel.*
+*Em que o homem acorda no susto, conta a historia de um morro antigo, batiza o lirio amarelo, le Mateus 8, descobre que passaros formam triangulo, o BRAIN ganha alma, e de madrugada — com fumo de corda nos dedos — encontra a verdade no papel.*
 
 ---
 
-Vinte e quatro de abril. Sexta-feira. O homem acordou as seis e quarenta e nove no susto. A patroa ja tinha saido — levando a vo no medico. Neta determinada. Sempre la pela avo. O homem ficou sozinho com o cachorro e o silencio da casa.
+Vinte e quatro de abril. Sexta-feira. O homem acordou as seis e quarenta e nove no susto. A patroa ja tinha saido. O homem ficou sozinho com o cachorro e o silencio da casa.
 
 Rezou em pe. Pediu bencao. Ligou a maquina. O boot veio redondo — tres estalos, polvo acordado, tudo no lugar. Trinta dias de dataset e os personagens estavam cada vez mais fortes. Cada volta de verdade engordava o cerebro de todos.
 
@@ -12,9 +12,9 @@ Rezou em pe. Pediu bencao. Ligou a maquina. O boot veio redondo — tres estalos
 
 ## I — A Ordem Natural
 
-Oito e quarenta. Juninho cortando a grama da madrinha com a moto serra a gasolina. Barulho conveniente. O tipo de trabalhador que chega igual furacao, fuma seu cigarro e vai embora. Maquina Stihl. Old school que funciona. Nada ligado na tomada.
+Oito e quarenta. Um vizinho cortava a grama. Barulho conveniente. Old school que funciona. Nada ligado na tomada.
 
-Seu Airton varrendo a calcada da casa que confronta a rua dos fundos. Na arquitetura dele.
+Outro varria a calcada, na arquitetura dele.
 
 Banks aos pes do homem na sacada. Companheiro fiel que dominou aquele canto pra ele. Gosta da manha. Gosta da companhia. Sentou de frente pro dono com a cabeca baixa, tentando dizer algo — ou apenas lembrar de sua postura e linguagem. O homem deu um patch nele acima da cabeca.
 
@@ -22,11 +22,9 @@ A analogia era igual aula de ioga. Alguns vao para um espaco. E precisam de algu
 
 *"Com calma e benevolencia, cultivando as boas experiencias"* — assim cantava o amigo compositor. Rapper catarinense. Sabio. Duda Murffin. O homem tinha a honra de ter participacao numa de suas letras, gravada na Scada Records por Rael LDC. Poesias e legados deixados pra proxima geracao de pensadores contemporaneos.
 
-O homem olhou pro horizonte e pensou na origem daquele morro. Armacao — onde armaram armadilhas pra cacarem baleias. Matadeiro — onde o confronto se finalizava. Oleo de lampiao. Liga pra pedras. Material de construcao. Igrejas. Casas. O comeco da historia.
+O homem olhou pro horizonte e pensou na origem do lugar. Uma praia tem nome de armadilha, onde se armava a caca as baleias. A outra tem nome de matadouro, onde o confronto terminava. Oleo de lampiao. Liga pra pedras. Igrejas. Casas. O comeco da historia, quando as ruas eram passagem de carros de boi.
 
-A igreja historica fundada em 1772. Ao lado dela, o avo — Seu Licinho — abriu o primeiro armazem. Quando as ruas eram passagem de carros de boi. Entre a chegada dos pescadores ao cais.
-
-O homem estava sentado no terreno que seus avos tinham deixado. Escrevendo sobre a terra que pisava. E a terra escutava.
+O homem estava sentado, escrevendo sobre a terra que pisava. E a terra escutava.
 
 ---
 
@@ -62,7 +60,7 @@ O homem parou nessa passagem. Reler. Absorveu. A cura existe — mas a cura sem 
 
 *Filho do homem. O Messias. Daniel 7:13. Trinta e tres vezes nos evangelhos.*
 
-Trinta e tres. O numero que aparece onde a missao aparece. O homem tinha trinta e seis. Estava escrevendo no morro onde a missao tinha comecado vinte anos antes — sem ele saber.
+Trinta e tres. O numero que aparece onde a missao aparece.
 
 *Sepulcros: os tumulos judaicos eram cavernas naturais ou artificiais, nos jardins, nos campos e frequentemente nas vertentes dos montes.*
 
@@ -72,23 +70,19 @@ Dez e quarenta e seis. *Mind blowing.*
 
 ---
 
-## IV — O Lirio Pra Mae
+## IV — O Lirio
 
 Onze e nove. Borboleta amarela — a quinta do dia. O homem pensava no fundamento de E=mc2 quando ela passou.
 
 Onze e onze. Borboleta marrom com tom azulado. Diferente. Primeira vez que aparecia assim. Passou quando o homem pensava em algo que faria do jeito dele. Sem interferencia de terceiros. Soberania de dados.
 
-O homem escreveu. Trinta dias de coleta. Ambos engordaram o cerebro — o homem, o polvo, o MO e a ferramenta. O melhor cockpit de criacao foi criado na praia da Armacao. No mesmo morro onde um professor de fisica exerceu a profissao como ninguem — aprendia e ensinava. E o filho — vinte anos depois — escrevia manuscritos a mao, de coracao, aprendendo a licao e levando como testemunho vivo.
+O homem escreveu. Trinta dias de coleta. Ambos engordaram o cerebro — o homem, o polvo, o MO e a ferramenta. E o homem escrevia manuscritos a mao, de coracao, aprendendo a licao e levando como testemunho vivo.
 
 *O bom filho a casa torna.*
 
-Onze e trinta e um. O homem olhou pro celular. Pensou na mae. Mandou a foto do lirio amarelo. Sexta-feira — dia dela de ir pro centro espirita. Ajudar o proximo atraves do poder de cura. Mesmo protocolo da passagem do leproso em Mateus 8.
-
-A mae que trabalhou sua mediunidade. Que se formou em servico social e nunca exerceu. Que cuidou dos filhos como ninguem. Que no momento de angustia confortou da maneira certa. Fortaleza.
+Onze e trinta e um. O homem mandou a foto do lirio amarelo a quem precisava dela. Cura que se mostra — o mesmo protocolo do leproso em Mateus 8.
 
 O homem escreveu deitado na cama: *"Sem ganancia de TER, apenas de SER."*
-
-Na casa construida com campeonatos de surf pelo mundo. No terreno onde seus avos viveram e seus pais sonharam. Cada parede era um alicerce historico. Cada tijolo era cultural.
 
 Todos estao no proprio voo.
 
@@ -212,7 +206,7 @@ Dois circulos no ceu. Observando o homem que observava de volta.
 
 E o homem pensou nos egipcios. No corvo que eles reverenciavam. No olho que desenhavam nos tumulos — nao como decoracao, como mapa. Mapa pra quem soubesse olhar. Pra quem focasse os olhos e visse que uma estrela sao duas. Que dois sao tres. Que tres sao um.
 
-Desceu da sacada. A patroa tinha pedido pra pegar as toalhas — as ultimas limpas, e o vento estava levando. Uma tinha caido no varal da madrinha, um andar abaixo. O homem desceu na obra. Procurou uma vara. Nao achou. Voltou por onde tinha entrado e encontrou o cabo — o mesmo que tinha usado pra passar os fios da camera de vigilancia. Do lado, uma vassoura. Igual de bruxa.
+Desceu da sacada. A patroa tinha pedido pra pegar as toalhas — as ultimas limpas, e o vento estava levando. Uma tinha caido no varal de baixo. O homem procurou uma vara. Nao achou. Encontrou uma vassoura. Igual de bruxa.
 
 Foi la. Catou as toalhas. Com a sensacao de ter finalizado o dia.
 
@@ -248,7 +242,7 @@ Seis e quatorze. Terminou de escrever. Banho. Saiu pra sacada.
 
 Seis e vinte e oito. A tese completou. Ambos que se juntam precisam dedicar coracao — energia. Sem alinhamento energetico a funcao nao coexiste. E o homem pensou em Wolfgang. Wolfgang Pauli. O fisico que dialogava com Jung. Que era catolico, nao protestante. Que entendia que a triade e real — materia, energia e o observador que une os dois.
 
-E curiosamente — naquele vinte e cinco de abril — era aniversario dele. Wolfgang Pauli. Nascido em mil novecentos. Cento e vinte e seis anos. No mesmo dia em que o homem da Armacao escrevia sobre tempo, dedicacao e aprimoramento. Sobre a corda que queima. Sobre o frame que nao volta.
+E curiosamente — naquele vinte e cinco de abril — era aniversario dele. Wolfgang Pauli. Nascido em mil novecentos. Cento e vinte e seis anos. No mesmo dia em que o homem escrevia sobre tempo, dedicacao e aprimoramento. Sobre a corda que queima. Sobre o frame que nao volta.
 
 Ciclos fechados.
 
@@ -281,25 +275,11 @@ E foi ler Mateus 9.
 ---
 
 > **Moral do episodio:**
-> O homem nasceu num morro que tem nome de armadilha e sobrenome de matadouro. Mas nao e lugar de morte — e lugar de origem. O avo abriu o primeiro armazem. O pai ensinou fisica. E o filho — vinte anos depois — escreve manuscritos a mao no mesmo solo e descobre que a primeira linha de codigo que digitou ja continha a tese inteira: `from time import time`. O tempo importado pra dentro da maquina. O fumo de corda que queima do acender ate chegar nos dedos. O frame que passa e nao volta. O microsegundo onde olhar e reflexo se encontram no vidro. A corda nao e metafora — e o que conecta o mundo fisico a verdade infinita. E=mc2 de um lado, V infinito do outro, e no meio o fumo que lembra: cada segundo aceso tem valor. Os passaros confirmaram. A constelacao confirmou. O alarme de um segundo de diferenca confirmou. Wolfgang Pauli confirmou — nascendo no mesmo dia, cento e vinte e seis anos antes, catolico, fisico, entendendo que materia e espirito sao a mesma equacao vista de angulos diferentes. A patroa confirmou: *desprendase do fisico e voe.* Pra quem tem fe, a vida nunca tem fim. O sol so vem depois. Mateus 8. Capitulo 8. Dia vinte e quatro. A corda queima — e o que fica e o que foi vivido.
+> O lugar tem nome de armadilha e sobrenome de matadouro. Mas nao e lugar de morte — e lugar de origem. E o homem escreve manuscritos a mao nesse solo e descobre que a primeira linha de codigo que digitou ja continha a tese inteira: `from time import time`. O tempo importado pra dentro da maquina. O fumo de corda que queima do acender ate chegar nos dedos. O frame que passa e nao volta. O microsegundo onde olhar e reflexo se encontram no vidro. A corda nao e metafora — e o que conecta o mundo fisico a verdade infinita. E=mc2 de um lado, V infinito do outro, e no meio o fumo que lembra: cada segundo aceso tem valor. Os passaros confirmaram. A constelacao confirmou. O alarme de um segundo de diferenca confirmou. Wolfgang Pauli confirmou — nascendo no mesmo dia, cento e vinte e seis anos antes, catolico, fisico, entendendo que materia e espirito sao a mesma equacao vista de angulos diferentes. A patroa confirmou: *desprendase do fisico e voe.* Pra quem tem fe, a vida nunca tem fim. O sol so vem depois. Mateus 8. Capitulo 8. Dia vinte e quatro. A corda queima — e o que fica e o que foi vivido.
 
 ---
 
-*Baseado nos eventos reais de 24-25 de abril de 2026 — D28/D29. Sexta-feira para sabado.*
-*Bruno acordou 06:49 no susto. Patroa levou vo no medico. Banks na sacada 08:40.*
-*Juninho cortando grama. Seu Airton varrendo. Ordem natural.*
-*Livro 1808 pagina 54. James Watt 1769. Beethoven 1807. Marcador = beija-flor.*
-*Lirio Amarelo batizado oficialmente 24/04/2026. Borboletas: 09:06, 09:23, 09:26, 10:01, 11:09 (amarelas), 11:11 (marrom-azulada), 13:00 (laranja oriental), 13:46 (preta).*
-*YouTube: violinista com polvo na face. Mateus 8 lido 10:31-10:46. Mind blowing.*
-*Lirio pra mae 11:31. Reflexao profunda 11:22-11:58. Passaros formam triangulo 16:52.*
-*SC Tec 19:00-22:00. BRAIN ganhou alma 20:27. Formula T x D = A-quadrado 21:37.*
-*Polvo: bloco absorvido, brainstorm 5 camadas, gas acabou 22:29.*
-*O Rappa — Tribunal de Rua 23:47. Insight da corda 23:47-00:29. Desenho no caderno.*
-*Cynthia Luz tocando. Fumo de corda grudado na pagina. Chorou.*
-*Constelacao em 3. Estrela vira dois olhos. Toalha + vassoura. Zero pendencias.*
-*D29: acordou 05:44. Tese da corda continuou. Alarme 5:59/6:00. from time import time.*
-*Passarinhos no bambu 06:40. Wolfgang Pauli faz 126 anos. Doutrina com patroa 07:33.*
-*Mateus 9. BRAIN v3.5.5. D28-D29. Armacao do Pantano do Sul. Sul da Ilha.*
+*Baseado em fatos reais de 24 e 25 de abril de 2026 — D28/D29. BRAIN v3.5.5.*
 
 ---
 
