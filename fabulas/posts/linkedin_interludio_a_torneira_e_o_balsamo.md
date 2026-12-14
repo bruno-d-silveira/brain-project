@@ -9,7 +9,7 @@
 
 De manha, abri a torneira e nao veio nada.
 
-O cano fez aquele barulho de garganta seca — ar empurrando ar, sem uma gota. Sem agua nao tem banho. Sem banho nao tem ritual. O dia comecou fora da ordem.
+O cano fez aquele barulho de garganta seca — ar empurrando ar, sem uma gota. Sem agua nao tem banho. Sem banho nao tem a rotina da manha. O dia comecou fora da ordem.
 
 Fui ver a tigela do cachorro. Cheia. Eu tinha enchido na noite anterior, sem saber que ia faltar.
 

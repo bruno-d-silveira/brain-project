@@ -20,7 +20,7 @@ O cachorrinho deitou. Mas não dormiu.
 
 De manhã, João abriu a torneira e não veio nada.
 
-Girou de novo. Nada. O cano fez aquele barulho de garganta seca — ar empurrando ar, sem uma gota. O dia tinha começado fora da ordem. Sem água não tem banho. Sem banho não tem ritual. Sem ritual o corpo acorda mas não desperta.
+Girou de novo. Nada. O cano fez aquele barulho de garganta seca — ar empurrando ar, sem uma gota. O dia tinha começado fora da ordem. Sem água não tem banho. Sem banho não tem a rotina da manhã. Sem rotina o corpo acorda mas não desperta.
 
 João ficou olhando a torneira fechada. Pensou no ensinamento que leu uma vez e nunca mais esqueceu: primeiro nos limpamos. Nas águas da vida. Antes de fazer, antes de falar, antes de sair — limpa o templo. Que é o corpo. Que é a casa de cada um.
 
@@ -174,7 +174,7 @@ Amanhã o sol vai raiar. E uma nova história vem.
 
 ##### Notas de campo — D83, 26 de junho de 2026
 
-*Madrugada D82→D83: Banks uivou pro carro do gás durante leitura de Marcos 13 (mini apocalipse). Patroa testemunhou. Carro passou 3×. Uivo no fim do capítulo. Manhã: torneira seca — água cortada, ritual matinal quebrado. Tigela do Banks cheia da noite anterior. Café, ligação com amigo — debate sobre obras vs julgamento, convicção vs maleabilidade, Bruce Lee "be water." João 9 lido: "enquanto o mundo dorme ele é a luz." Marcos 14 lido: Maria de Betânia, bálsamo sem palavras. 12:27 reflexão: "todas as pessoas querem controlar como devo reagir." Maquiavel O Príncipe achado na estante com marcador de página na p.61, cap. VII (principados conquistados com armas alheias). Marcador de ~2006-2009. Asterisco no rodapé. Livro sobre o laptop — foto. 13:40 Rasmussen no vídeo: "o intermediário é o que mais recebe e menos trabalha." Sono à tarde. 17:04 tese Maquiavel × Atos 4 amarrada. D83, BRAIN dia 83. Solstício já passou — a luz cresce. Soundtrack: O Rappa, A Vida Nunca Tem Fim.*
+*Madrugada D82→D83: Banks uivou pro carro do gás durante leitura de Marcos 13 (mini apocalipse). Carro passou 3×. Uivo no fim do capítulo. Manhã: torneira seca — água cortada, rotina matinal quebrada. Tigela do Banks cheia da noite anterior. Debate sobre obras vs julgamento, convicção vs maleabilidade, Bruce Lee "be water." João 9 lido: "enquanto o mundo dorme ele é a luz." Marcos 14 lido: Maria de Betânia, bálsamo sem palavras. Reflexão: "todas as pessoas querem controlar como devo reagir." Maquiavel O Príncipe achado na estante com marcador de página na p.61, cap. VII (principados conquistados com armas alheias). Marcador de ~2006-2009. Asterisco no rodapé. Livro sobre o laptop — foto. Rasmussen no vídeo: "o intermediário é o que mais recebe e menos trabalha." Tese Maquiavel × Atos 4 amarrada. D83, BRAIN dia 83. Solstício já passou — a luz cresce. Soundtrack: O Rappa, A Vida Nunca Tem Fim.*
 
 ---
 
