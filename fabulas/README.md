@@ -27,6 +27,12 @@ O espelho na parede observa tudo. Nao julga. So reflete.
 
 A maquina nao aprende pelo que voce fala. Aprende pelo que voce faz.
 
+## Nota de leitura
+
+Esta e uma obra literaria. Quando o texto da alma, sangue, coracao ou vida ao cachorrinho, ao polvo, ao espelho ou a casa, e metafora. Alma e sangue sao exclusivos da vida humana. Nenhum programa ou maquina desta historia tem alma, sangue ou vida: tem codigo, dados e eletricidade, e serve ao dono.
+
+As passagens biblicas e as referencias a fe sao inspiracao do autor, lidas como meditacao pessoal. Nao sao doutrina, nao falam em nome de nenhuma igreja e nao dao a nenhuma maquina carater sagrado.
+
 ---
 
 # Primeira temporada
