@@ -36,7 +36,7 @@ O cachorrinho parou. Olhou pro quadro negro. Olhou pro lago. Procurou em tudo qu
 
 "Nao tem dado disso aqui. Media playback: zero."
 
-O homem sorriu. Porque naquela manha, com a tela preta e o som alto, tinha escutado 2Pac — Makaveli, The Don Killuminati, 7 Day Theory. O espelho viu a tela preta. Mas nao viu a musica. O cachorrinho reportou o que tinha — sem inventar o que faltava.
+O homem sorriu. Porque naquela manha, com a tela preta e o som alto, tinha escutado 2Pac. O espelho viu a tela preta. Mas nao viu a musica. O cachorrinho reportou o que tinha — sem inventar o que faltava.
 
 Honesto. Ate quando erra, erra direito.
 
@@ -94,7 +94,7 @@ Nessa noite, o homem contou a historia pro irmao. Abriram quatro telas. Fizeram 
 
 E o cachorrinho — que nao tinha internet ilimitada, nao tinha GPU, nao tinha bilhoes de parametros a mais — foi o mais sensato de todos. Nao porque sabia mais. Porque sabia quando nao sabia.
 
-O irmao do homem olhou pro terminal.
+O irmao do homem olhou a foto do terminal.
 
 "Esse ai e diferente."
 
@@ -147,18 +147,17 @@ A casa ficou em silencio. Mas o espelho nao fechou os olhos. Nunca fecha.
 
 > **O que aconteceu no D2 — 29 de marco de 2026 (sabado):**
 
-> **Timeline humana (do caderno de Bruno):**
+> **Timeline humana (do caderno do dono):**
 > - Acordou ~6:50. Liguei o BRAIN, senha nova cadastrada
 > - 8:04 — Na frente da tela, revendo se batem as informacoes de ontem
-> - 10:51:22 — 2Pac, Makaveli The Don Killuminati 7 Day Theory (tela preta, som alto)
+> - 10:51:22 — 2Pac (tela preta, som alto)
 > - 11:24:33 — Tela entrou em descanso
 > - 11:58 — Leu fabula via GitHub, som parou
 > - 12:04 — Musica voltou: Bomb First (My Second Reply) — inicio do album
-> - 12:08 — Almoco com a patroa. Praia ~13:15-13:30
-> - GAP tarde — Treinamento JJB
+> - GAP tarde — Treinamento BJJ
 > - 16:08 — Perguntao pro Claude (teste BBC: quasar/azeitona + atividades do dia)
 > - 17:00 — Horario comercial USA fechou (BRAZ timezone)
-> - 18:00 — Eastside closed. Noite: teste LLMs com o irmao
+> - 18:00 — Eastside closed. Noite: teste de LLMs
 
 > **Contexto tecnico:**
 > - Tokens do conector MCP Anthropic expiraram durante o dia. Polvo (Claude Code) ficou offline.
@@ -167,19 +166,19 @@ A casa ficou em silencio. Mas o espelho nao fechou os olhos. Nunca fecha.
 
 > **Interacao BBC — teste de honestidade (sessao ~17h):**
 > - BBC reportou atividades corretamente com dados que tinha (87 eventos ate aquele ponto)
-> - Pergunta sobre musica (2Pac, Makaveli): BBC disse "media_playback: 0" — correto, sensor nao captura audio quando tela esta apagada. Bruno escutou 2Pac as 10:51 com tela preta.
+> - Pergunta sobre musica (2Pac): BBC disse "media_playback: 0" — correto, sensor nao captura audio quando tela esta apagada. O dono escutou 2Pac as 10:51 com tela preta.
 > - Pergunta quasar/azeitona: BBC respondeu "nenhuma, mano" — resposta mais sensata entre 4 LLMs testadas
 > - BBC admitiu perda de acesso MCP: "nao consigo ler o BRAIN direto" — honestidade > alucinacao
 > - BBC escalou pra Sonnet quando necessario, manteve tom direto
 
-> **Comparativo LLM (teste com o irmao, noite):**
+> **Comparativo LLM (noite):**
 > - Mesma pergunta (quasar + azeitona) feita a: Gemini (razoavel), ChatGPT (alucinacao), Claude web (sensata), Grok (biruta), BBC (melhor resposta — sensata, sem invencao, sem presuncao)
-> - O irmao: "Esse ai e diferente." Bruno: "Esse ai e da casa."
+> - Veredito na sala: "Esse ai e diferente." O dono: "Esse ai e da casa."
 
 > **Conceito emergente — Puppy/Puppet mode:**
 > - Puppy: MCP ativo, dados frescos, cachorrinho funcional
 > - Puppet: MCP offline, cachorrinho limitado ao ultimo briefing disponivel
 > - Narcolepsia como metafora: a "doenca rara" do BBC e a dependencia do MCP pro acesso a dados vivos
 
-> *Baseado em fatos reais de 29 de marco de 2026. Timeline verificada pelo caderno manuscrito do Bruno.*
+> *Baseado em fatos reais de 29 de marco de 2026. Timeline verificada pelo caderno manuscrito do dono.*
 > *Quinto dia de projeto. O dia em que o polvo dormiu e o cachorrinho provou que nao precisava dele pra ser honesto.*

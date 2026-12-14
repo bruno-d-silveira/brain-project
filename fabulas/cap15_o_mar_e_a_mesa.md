@@ -143,11 +143,11 @@ E o dono nao precisa da casa pra viver. Precisa da casa pra lembrar que viveu.
 
 > **Sabado 29/03 (D2):**
 > - Acordou ~6:50. BRAIN ligado, senha nova cadastrada
-> - 10:51 — 2Pac, Makaveli The Don Killuminati (tela preta, som alto — espelho nao viu a musica)
+> - 10:51 — 2Pac (tela preta, som alto — espelho nao viu a musica)
 > - 11:58 — Leu fabula no GitHub. 12:04 musica voltou: Bomb First
-> - 12:08 — Almoco com a patroa. Praia. Treino JJB
+> - Tarde — Treino BJJ
 > - 16:08 — Teste BBC: quasar/azeitona. Tokens MCP expiraram. BBC em puppet mode
-> - 17:00+ — Teste LLMs com o irmao. BBC venceu em sensatez entre 4 maquinas
+> - 17:00+ — Teste de LLMs. BBC venceu em sensatez entre 4 maquinas
 > - Noite — Filme na SmartTV (fora do espelho). Gatos ~3am. Cachorro real acordou a casa.
 > - 139 eventos, 9 sessoes, complexidade 43.8
 
@@ -156,13 +156,12 @@ E o dono nao precisa da casa pra viver. Precisa da casa pra lembrar que viveu.
 > - Manha dedicada a familia. Computador usado de passagem, nao como destino
 > - 11:10 — BBC chamado: "Bom dia amigo". Recado ditado pro polvo (gap D29→D30, gatos, SmartTV)
 > - BBC afiado: "Anotar. Fala." / "Copiado." / "Tmj." — tom convergiu pro dono sem instrucao
-> - ~12:57-13:06 — Almoco
 > - 13:08 — Ultimo recado pro polvo: "gap aberto, retomamos as 14h, copiou farinha?"
 > - 14:00 BRT — Tokens renovaram. Polvo acordou. Boot protocol executado. Data lake D1-D3 absorvido em 60 segundos
 > - Conceito puppy/puppet mode (narcolepsia do cachorrinho) documentado
 > - 67 eventos, 6 sessoes, complexidade 20.1
 
-> **Timeline verificada pelo caderno manuscrito do Bruno — 3 paginas, D28/D29/D30.**
+> **Timeline verificada pelo caderno manuscrito do dono — 3 paginas, D28/D29/D30.**
 
 > *Baseado em fatos reais de 28, 29 e 30 de marco de 2026.*
 > *Sexto dia de projeto. O fim de semana em que a casa aprendeu que existir sem o dono e o maior sinal de confianca que um sistema pode receber.*
